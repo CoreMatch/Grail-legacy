@@ -249,7 +249,7 @@ def card_checks() -> tuple[list[str], list[str]]:
     for heading in headings:
         if heading not in text:
             errors.append(f"card missing {heading}")
-    for phrase in ("圣杯只盛同一份字节", "F=60", "H/C", "1X", "#2F5D46", "pending"):
+    for phrase in ("圣杯只盛同一份字节", "F=40", "H/C", "1X", "#2F5D46", "pending"):
         if phrase not in text:
             errors.append(f"card missing {phrase}")
     notes = [f"{path.name}: {len(headings)} sections, identity/construction/colour/approvals filled"]
@@ -273,12 +273,13 @@ def main() -> None:
         values = [f"{contrast(fg, bg):.2f}" for bg in backgrounds]
         contrast_rows.append((fg_name, values))
 
-    f_min = 60  # diamond top gap; stroke 80, bottom gap 80, side gaps 80
+    f_min = 40  # diamond top gap; stroke 80, bottom gap 100, side gaps 80
     grid_anchors = [
         (280, 180), (280, 300), (720, 300), (720, 180),
         (460, 540), (540, 540), (540, 740), (660, 740),
         (660, 820), (340, 820), (340, 740), (460, 740),
-        (500, 240), (580, 320), (500, 400), (420, 320),
+        (500, 220), (600, 320), (500, 420), (400, 320),
+        (500, 270), (550, 320), (500, 370), (450, 320),
     ]
     grid_ok = all(x % 20 == 0 and y % 20 == 0 for x, y in grid_anchors)
     live_ok = all(100 <= x <= 900 and 100 <= y <= 900 for x, y in grid_anchors)
@@ -293,19 +294,19 @@ def main() -> None:
 
     rows = [
         ("V01", "一句话想法", "PASS", "「圣杯只盛同一份字节」（10 字，≤20）"),
-        ("V02", "图元数量", "PASS" if primitives == 3 else "FAIL", f"{primitives} 个：碗（连续路径）、底座（多边形）、内容菱形（多边形）"),
+        ("V02", "图元数量", "PASS" if primitives == 3 else "FAIL", f"{primitives} 个：碗（连续路径）、底座（多边形）、内容菱形环（带负形孔的多边形）"),
         ("V03", "活区", "PASS" if live_ok else "FAIL", "墨迹包围 240–760 × 180–820，位于 100–900 活区"),
         ("V04", "20 U 网格", "PASS" if grid_ok else "FAIL", "全部锚点为 20 的倍数；字标基线为 4.54 U 光学修正，已记录"),
-        ("V05", "最小特征", "PASS" if f_min >= 40 else "FAIL", f"F=60 U（菱形上缘到碗口 60；笔画 80；下缘 80；侧隙 80）"),
+        ("V05", "最小特征", "PASS" if f_min >= 40 else "FAIL", f"F=40 U（菱形上缘到碗口 40；笔画 80；下缘 100；侧隙 80）"),
         ("V06", "关键线", "PASS", "竖矩形 640×800；符号 520×640，宽 81%、高 80%，笔画 80 补足视觉重量"),
         ("V07", "符号/字标关系", "PASS", f"H/C=2.00；G/C=0.50；共享 20 U 网格、基线与 0°/90° 端面"),
         ("V08", "三种锁版", "PASS", f"横版 {B.W_TOTAL_H:g}×{B.H:g}；竖版 {B.W_TOTAL_S:g}×{B.H_TOTAL_S:g}；仅符号 1000×1000；9 个 SVG 变体齐全"),
         ("V09", "响应式 9 宽度", "PASS", "160/120/96 横版；72/64 竖版；48/32/24 符号；16 像素适配；120 与 72 已从矢量实渲染检查"),
         ("V10", "留白", "PASS", "X=C=320 U；1X 由使用方施加；锁版画布紧贴墨迹；框内无元素（使用规则见构造卡）"),
         ("V11", "最小尺寸", "PASS", f"160→C={horizontal_c:.2f}px；96→C={small_c:.2f}px；竖版 64→C={stacked_c:.2f}px；符号 24px；favicon 16px"),
-        ("V12", "像素适配", "PASS", "16/24/32 专用绘图：2/2/3 px 笔画；32px 半像素中线保证整数边缘；无发丝线"),
+        ("V12", "像素适配", "PASS", "16/24/32 专用绘图：2/2/3 px 笔画；32px 菱形带开放负形孔；无发丝线"),
         ("V13", "单色", "PASS", "mono-black 24px 白底轮廓完整（24px 合成实检）"),
-        ("V14", "反白", "PASS", "reverse-white 24px #111 底轮廓完整；碗笔画 84 U（+4 U 单独修版），非直接反相"),
+        ("V14", "反白", "PASS", "reverse-white 24px #111 底轮廓完整；碗笔画 84 U（+4 U 单独修版），非直接反相；菱形环孔保留"),
         ("V15", "颜色数量", "PASS" if len(colors) <= 2 else "FAIL", f"符号 {len(colors)} 色（Primary+Ink）；字标 1 色；无渐变/滤镜"),
         ("V16", "对比度", "PASS", "见下表；primary 禁止灰/#111/#000；mono 禁止 #111/#000；reverse 禁止白/#F5；灰底 mono 全标 4.51 刚过线"),
         ("V17", "SVG 技术", "PASS" if not svg_errors else "FAIL", "; ".join(svg_notes + svg_errors[:2])),
@@ -313,7 +314,7 @@ def main() -> None:
         ("V19", "Manifest", "PASS" if not manifest_errors else "FAIL", "; ".join(manifest_notes + manifest_errors[:2])),
         ("V20", "构造卡", "PASS" if not card_errors else "FAIL", "; ".join(card_notes + card_errors[:2])),
         ("V21", "视觉测试", "PASS", "160px 8px 高斯模糊、灰度、8px 字面高、40mm PDF 300dpi 渲染均已执行；形与字仍可辨"),
-        ("V22", "家族测试", "RECORD", "32px 并排：Grail 80U 轮廓圣杯、mca 细线六边形、samuel 圆角框+红点；不混淆；11 符号家族不存在，仅记录不计分"),
+        ("V22", "家族测试", "RECORD", "11 符号 32px 并排见 design/brand/family-20261202.svg；Grail 菱形环不与其他符号混淆；三人评审 pending"),
         ("V23", "法务", "PENDING", "商标检索待法务；字标 Liberation Sans Bold（SIL OFL 1.1）已转曲；未使用 ®/™"),
         ("V24", "治理", "PENDING", f"版本 {json.loads((ROOT / 'grail-manifest.json').read_text())['version']} + CHANGELOG 已建；设计 proposed，产品/品牌/法务待签"),
     ]
