@@ -64,7 +64,9 @@ PEDESTAL = (
     "M460,540 L540,540 L540,740 L660,740 L660,820 "
     "L340,820 L340,740 L460,740 Z"
 )
-DIAMOND = "M500,240 L580,320 L500,400 L420,320 Z"
+# Hollow diamond: outer 200 U, inner counter 100 U. The counter stays open at
+# 32 px so the mark still reads as "one object inside the cup".
+DIAMOND = "M500,220 L600,320 L500,420 L400,320 Z M500,270 L550,320 L500,370 L450,320 Z"
 
 # Pixel-fit variants (dedicated drawings, not scaled masters)
 PIXELS = {
@@ -88,7 +90,7 @@ PIXELS = {
         "pedestal": (
             "M14,22 L17,22 L17,25 L23,25 L23,28 L9,28 L9,25 L14,25 Z"
         ),
-        "content": "M16,8 L20,12 L16,16 L12,12 Z",
+        "content": "M16,7 L21,12 L16,17 L11,12 Z M16,10 L18,12 L16,14 L14,12 Z",
     },
 }
 
@@ -191,7 +193,7 @@ def symbol_body(variant: str, scale: float = 1.0, tx: float = 0.0, ty: float = 0
         f'<path d="{BOWL}" fill="none" stroke="{structure}" stroke-width="{stroke}" '
         f'stroke-linecap="butt" stroke-linejoin="miter"/>'
         f'<path d="{PEDESTAL}" fill="{structure}"/>'
-        f'<path d="{DIAMOND}" fill="{content}"/>'
+        f'<path d="{DIAMOND}" fill="{content}" fill-rule="evenodd"/>'
         f"</g>"
     )
 
@@ -214,7 +216,7 @@ def make_symbol_svg(variant: str, pixel: int | None = None) -> str:
             f'<path d="{geometry["bowl"]}" fill="none" stroke="{structure}" '
             f'stroke-width="{stroke}" stroke-linecap="butt" stroke-linejoin="miter"/>'
             f'<path d="{geometry["pedestal"]}" fill="{structure}"/>'
-            f'<path d="{geometry["content"]}" fill="{content}"/>'
+            f'<path d="{geometry["content"]}" fill="{content}" fill-rule="evenodd"/>'
         )
         return svg_doc(pixel, pixel, body, f"symbol {pixel}px")
     return svg_doc(CANVAS, CANVAS, symbol_body(variant), "symbol")
@@ -475,6 +477,7 @@ def cairo_symbol(ctx: cairo.Context, variant: str, tx: float = 0.0, ty: float = 
     draw_parsed(ctx, parse_path(PEDESTAL))
     ctx.fill()
     ctx.set_source_rgb(*RGB[content])
+    ctx.set_fill_rule(cairo.FILL_RULE_EVEN_ODD)
     draw_parsed(ctx, parse_path(DIAMOND))
     ctx.fill()
     ctx.restore()
@@ -582,7 +585,7 @@ def build_manifest() -> None:
     manifest = {
         "id": "grail",
         "name": "Grail",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "updated": "2026-12-02",
         "canonicalPath": "maintanance/Grail/brand",
         "canvas": CANVAS,
