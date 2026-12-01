@@ -1,0 +1,765 @@
+{
+  "id": "grail",
+  "name": "Grail",
+  "version": "1.0.0",
+  "updated": "2026-12-02",
+  "canonicalPath": "maintanance/Grail/brand",
+  "canvas": 1000,
+  "grid": 20,
+  "liveArea": 800,
+  "keyline": "vertical-rect",
+  "stroke": 80,
+  "cornerRadius": 0,
+  "symbol": {
+    "height": 640,
+    "width": 520
+  },
+  "wordmark": {
+    "capHeight": 320,
+    "tracking": 1.5,
+    "outlined": true,
+    "font": "LiberationSans-Bold.ttf",
+    "license": "SIL Open Font License 1.1"
+  },
+  "ratio": {
+    "symbolToCap": 2.0,
+    "gap": 0.5
+  },
+  "clearSpace": {
+    "unit": "capHeight",
+    "value": 1.0,
+    "minPx": 4
+  },
+  "minSize": {
+    "horizontal": 160,
+    "horizontalSmall": 96,
+    "stacked": 64,
+    "symbol": 24,
+    "favicon": 16
+  },
+  "colors": {
+    "primary": "#2F5D46",
+    "ink": "#14181D",
+    "paper": "#F4F6F5",
+    "accent": null
+  },
+  "variants": [
+    "primary-color",
+    "mono-black",
+    "reverse-white"
+  ],
+  "files": [
+    {
+      "path": "master/grail-horizontal-master.svg",
+      "type": "svg",
+      "lockup": "horizontal",
+      "variant": "primary-color",
+      "role": "master",
+      "sha256": "79e60f601edfe025ac791bcf39b760222fbefb2b53c943d9a46f433809c494ae"
+    },
+    {
+      "path": "master/grail-stacked-master.svg",
+      "type": "svg",
+      "lockup": "stacked",
+      "variant": "primary-color",
+      "role": "master",
+      "sha256": "a7da8ecda6304a8a3dad5100dc7709da3556c5742463ab6e78c959f8590ffcd8"
+    },
+    {
+      "path": "master/grail-symbol-master.svg",
+      "type": "svg",
+      "lockup": "symbol",
+      "variant": "primary-color",
+      "role": "master",
+      "sha256": "9f9b7d67131a49f4972ad761f0c49b8509150c5c39e9f3676b1a2dda4a8dc67b"
+    },
+    {
+      "path": "svg/grail-horizontal-mono-black.svg",
+      "type": "svg",
+      "lockup": "horizontal",
+      "variant": "mono-black",
+      "sha256": "9fa6deff99e01457375a10ecd0955ef39f80251e0e61bb1c246c91412d8bdbff"
+    },
+    {
+      "path": "svg/grail-horizontal-primary-color.svg",
+      "type": "svg",
+      "lockup": "horizontal",
+      "variant": "primary-color",
+      "sha256": "79e60f601edfe025ac791bcf39b760222fbefb2b53c943d9a46f433809c494ae"
+    },
+    {
+      "path": "svg/grail-horizontal-reverse-white.svg",
+      "type": "svg",
+      "lockup": "horizontal",
+      "variant": "reverse-white",
+      "sha256": "eda03acf0c03e6e02c58f505e01998e6daa29751fc0f99cee69e5b2766187973"
+    },
+    {
+      "path": "svg/grail-stacked-mono-black.svg",
+      "type": "svg",
+      "lockup": "stacked",
+      "variant": "mono-black",
+      "sha256": "af0535845789b720e4853526bcdb2f00f5cde3689bfaf72a77fd740fc6020568"
+    },
+    {
+      "path": "svg/grail-stacked-primary-color.svg",
+      "type": "svg",
+      "lockup": "stacked",
+      "variant": "primary-color",
+      "sha256": "a7da8ecda6304a8a3dad5100dc7709da3556c5742463ab6e78c959f8590ffcd8"
+    },
+    {
+      "path": "svg/grail-stacked-reverse-white.svg",
+      "type": "svg",
+      "lockup": "stacked",
+      "variant": "reverse-white",
+      "sha256": "1f19da75c84a0fa5cef0c0a6a5f265ed29ab6cbb2bb217b2e1708370059a7cf0"
+    },
+    {
+      "path": "svg/grail-symbol-mono-black-16.svg",
+      "type": "svg",
+      "lockup": "symbol",
+      "variant": "mono-black",
+      "size": 16,
+      "sha256": "8f57490562ebbea196b861b3a74f66108f5a24eb2fc0fa6660626161f5558aa0"
+    },
+    {
+      "path": "svg/grail-symbol-mono-black-24.svg",
+      "type": "svg",
+      "lockup": "symbol",
+      "variant": "mono-black",
+      "size": 24,
+      "sha256": "4e840ad36cdfc6107d17b9aeb1277fffb747af51f259a022e4c2ec8c32542bec"
+    },
+    {
+      "path": "svg/grail-symbol-mono-black-32.svg",
+      "type": "svg",
+      "lockup": "symbol",
+      "variant": "mono-black",
+      "size": 32,
+      "sha256": "c24c57904dc3cb5b7df44b8a63698188b47f86f3a7360c4323bd6f3df5faca67"
+    },
+    {
+      "path": "svg/grail-symbol-mono-black.svg",
+      "type": "svg",
+      "lockup": "symbol",
+      "variant": "mono-black",
+      "sha256": "d55a3cb5791e7b9e2523521c2f29275f8ad5add0e9683781717969cbaa9a7172"
+    },
+    {
+      "path": "svg/grail-symbol-primary-color-16.svg",
+      "type": "svg",
+      "lockup": "symbol",
+      "variant": "primary-color",
+      "size": 16,
+      "sha256": "47aa85a58448e9bb2bd18ec9968acaff09344eb007df4093c955ce6e220ade0b"
+    },
+    {
+      "path": "svg/grail-symbol-primary-color-24.svg",
+      "type": "svg",
+      "lockup": "symbol",
+      "variant": "primary-color",
+      "size": 24,
+      "sha256": "14005c0143eab1f3d3f51a63460fe8d37994ff83b371839682030d919cd32d9d"
+    },
+    {
+      "path": "svg/grail-symbol-primary-color-32.svg",
+      "type": "svg",
+      "lockup": "symbol",
+      "variant": "primary-color",
+      "size": 32,
+      "sha256": "f816ddf463a254a6ea39e581fc065b706ae045acee4350bf1657550e86e98f28"
+    },
+    {
+      "path": "svg/grail-symbol-primary-color.svg",
+      "type": "svg",
+      "lockup": "symbol",
+      "variant": "primary-color",
+      "sha256": "9f9b7d67131a49f4972ad761f0c49b8509150c5c39e9f3676b1a2dda4a8dc67b"
+    },
+    {
+      "path": "svg/grail-symbol-reverse-white-16.svg",
+      "type": "svg",
+      "lockup": "symbol",
+      "variant": "reverse-white",
+      "size": 16,
+      "sha256": "840cccd8c29b79a681ed98efa96aa084f0711c3a5249fe8ed4e55d1a93ba9477"
+    },
+    {
+      "path": "svg/grail-symbol-reverse-white-24.svg",
+      "type": "svg",
+      "lockup": "symbol",
+      "variant": "reverse-white",
+      "size": 24,
+      "sha256": "d8f708c0531d2f97c0533537aa1e43601381500633112bf5bb7208462b978627"
+    },
+    {
+      "path": "svg/grail-symbol-reverse-white-32.svg",
+      "type": "svg",
+      "lockup": "symbol",
+      "variant": "reverse-white",
+      "size": 32,
+      "sha256": "e937e6ed4ec7cff7d6f9c3d65aa4caa7c6851d4859c02e44551f9bb76214f666"
+    },
+    {
+      "path": "svg/grail-symbol-reverse-white.svg",
+      "type": "svg",
+      "lockup": "symbol",
+      "variant": "reverse-white",
+      "sha256": "2cf6a250eefded2ffcd64bcdceebe322f5b828b460b66adf7a485ca94d44ce93"
+    },
+    {
+      "path": "png/grail-horizontal-mono-black-1280.png",
+      "type": "png",
+      "lockup": "horizontal",
+      "variant": "mono-black",
+      "size": 1280,
+      "sha256": "c260f797637ff86f83d0ff5ae60cdea2b637871de6d7742f2ea17aabfc5af5ff"
+    },
+    {
+      "path": "png/grail-horizontal-mono-black-160.png",
+      "type": "png",
+      "lockup": "horizontal",
+      "variant": "mono-black",
+      "size": 160,
+      "sha256": "6ecece8d4ffaff51caada372ae18ecc3a38bb2ebf3216709e233691d524b4df5"
+    },
+    {
+      "path": "png/grail-horizontal-mono-black-320.png",
+      "type": "png",
+      "lockup": "horizontal",
+      "variant": "mono-black",
+      "size": 320,
+      "sha256": "30c60751c187ae3d78b5e37b5cd975129a94485b0f7c68f9e92940d43d6e0b14"
+    },
+    {
+      "path": "png/grail-horizontal-mono-black-640.png",
+      "type": "png",
+      "lockup": "horizontal",
+      "variant": "mono-black",
+      "size": 640,
+      "sha256": "806e220caada7f7630b82790ebad49d79cac1cf0e4ecf09dd7fcd5d69515f063"
+    },
+    {
+      "path": "png/grail-horizontal-mono-black-96.png",
+      "type": "png",
+      "lockup": "horizontal",
+      "variant": "mono-black",
+      "size": 96,
+      "sha256": "d0bff11837369855379bdee9b2e24c1ab50d2a99b502b507e29fd7228331430d"
+    },
+    {
+      "path": "png/grail-horizontal-primary-color-1280.png",
+      "type": "png",
+      "lockup": "horizontal",
+      "variant": "primary-color",
+      "size": 1280,
+      "sha256": "ffa9ab000dd08c5a994cd5d4dc3a855945a36341775016cc1c8852e8c0709033"
+    },
+    {
+      "path": "png/grail-horizontal-primary-color-160.png",
+      "type": "png",
+      "lockup": "horizontal",
+      "variant": "primary-color",
+      "size": 160,
+      "sha256": "98cc767406255db9bd3189f1ddda94a5c86fa36762775dd6eba4b30355aa8f1e"
+    },
+    {
+      "path": "png/grail-horizontal-primary-color-320.png",
+      "type": "png",
+      "lockup": "horizontal",
+      "variant": "primary-color",
+      "size": 320,
+      "sha256": "c874dfcef7b6515c5ab1e20f80916e3ad6fa7d313011bb538f42a7dc77830d74"
+    },
+    {
+      "path": "png/grail-horizontal-primary-color-640.png",
+      "type": "png",
+      "lockup": "horizontal",
+      "variant": "primary-color",
+      "size": 640,
+      "sha256": "d6bcd2f3f83902c790efacf0cbedb8d22a808a793bdb62612d21b5284a85a094"
+    },
+    {
+      "path": "png/grail-horizontal-primary-color-96.png",
+      "type": "png",
+      "lockup": "horizontal",
+      "variant": "primary-color",
+      "size": 96,
+      "sha256": "7a189bd39c757af9691771c6f62579fb4ccc1f5086f3d94f1d1aaf396eadf542"
+    },
+    {
+      "path": "png/grail-horizontal-reverse-white-1280.png",
+      "type": "png",
+      "lockup": "horizontal",
+      "variant": "reverse-white",
+      "size": 1280,
+      "sha256": "de977382e73179c70a4457e5d4161ff0bd5a3d73ba5ef68a142a26d069174cc1"
+    },
+    {
+      "path": "png/grail-horizontal-reverse-white-160.png",
+      "type": "png",
+      "lockup": "horizontal",
+      "variant": "reverse-white",
+      "size": 160,
+      "sha256": "dc8473779b3680f8d3ea0056d6509160fed617772016da9d0245f63b522c1000"
+    },
+    {
+      "path": "png/grail-horizontal-reverse-white-320.png",
+      "type": "png",
+      "lockup": "horizontal",
+      "variant": "reverse-white",
+      "size": 320,
+      "sha256": "313ca99ba11d8dcb7df16826f95d7a79cc37adfbdf7a96d3dd344dcfbff0c97e"
+    },
+    {
+      "path": "png/grail-horizontal-reverse-white-640.png",
+      "type": "png",
+      "lockup": "horizontal",
+      "variant": "reverse-white",
+      "size": 640,
+      "sha256": "4a9206e89cd53c4dfc39257f965cffbdec4a5da1190cd15f1721a1ad24fb6011"
+    },
+    {
+      "path": "png/grail-horizontal-reverse-white-96.png",
+      "type": "png",
+      "lockup": "horizontal",
+      "variant": "reverse-white",
+      "size": 96,
+      "sha256": "3f3eed9e8e337fd151531ba37700e3025898ae1bec9ecef2ebb69a3c06ab6fe4"
+    },
+    {
+      "path": "png/grail-stacked-mono-black-192.png",
+      "type": "png",
+      "lockup": "stacked",
+      "variant": "mono-black",
+      "size": 192,
+      "sha256": "ea7589f53fcad5ad429942684da4bd62103f24e4d8244c9ce331e518c5aa7882"
+    },
+    {
+      "path": "png/grail-stacked-mono-black-384.png",
+      "type": "png",
+      "lockup": "stacked",
+      "variant": "mono-black",
+      "size": 384,
+      "sha256": "0d0dfbc93491a607377b3c237ed76469566b89673260cf9d14b7ac4af08337a5"
+    },
+    {
+      "path": "png/grail-stacked-mono-black-64.png",
+      "type": "png",
+      "lockup": "stacked",
+      "variant": "mono-black",
+      "size": 64,
+      "sha256": "900643d7938da4e17e7666148b4de15b20495091b511d93d4bc64c70a1f8070d"
+    },
+    {
+      "path": "png/grail-stacked-mono-black-768.png",
+      "type": "png",
+      "lockup": "stacked",
+      "variant": "mono-black",
+      "size": 768,
+      "sha256": "23ca60ceda0d41e955a426c02dfab0a4fd958e3b81e19a39b13c5c9bc01cb400"
+    },
+    {
+      "path": "png/grail-stacked-mono-black-96.png",
+      "type": "png",
+      "lockup": "stacked",
+      "variant": "mono-black",
+      "size": 96,
+      "sha256": "2a0e1deaaa49973f7e6d652ee4ff219a801b4df08ff8b16a701a2d0a3b2cebd8"
+    },
+    {
+      "path": "png/grail-stacked-primary-color-192.png",
+      "type": "png",
+      "lockup": "stacked",
+      "variant": "primary-color",
+      "size": 192,
+      "sha256": "697bcadeee21fe255992ecc1e2a32a53a747e6e5105e805f65cccc3a21b0ac15"
+    },
+    {
+      "path": "png/grail-stacked-primary-color-384.png",
+      "type": "png",
+      "lockup": "stacked",
+      "variant": "primary-color",
+      "size": 384,
+      "sha256": "457ca77d07553688de47a5ea4fa13d7f1da2ffce4628d93c6d97d2513d6f6932"
+    },
+    {
+      "path": "png/grail-stacked-primary-color-64.png",
+      "type": "png",
+      "lockup": "stacked",
+      "variant": "primary-color",
+      "size": 64,
+      "sha256": "a2d933b598d22e2278c6010d8cc73c905b743c701d75e0eba4da402e8075c795"
+    },
+    {
+      "path": "png/grail-stacked-primary-color-768.png",
+      "type": "png",
+      "lockup": "stacked",
+      "variant": "primary-color",
+      "size": 768,
+      "sha256": "1b052fc9d5ae84286a58fa144d6311b313dd60aa033930cbe4ae4c94ac04b385"
+    },
+    {
+      "path": "png/grail-stacked-primary-color-96.png",
+      "type": "png",
+      "lockup": "stacked",
+      "variant": "primary-color",
+      "size": 96,
+      "sha256": "8e4cf74bcfe12ddf7f3002f97c26173bfaf794bcd3fe724190b1a1aa62eeaf26"
+    },
+    {
+      "path": "png/grail-stacked-reverse-white-192.png",
+      "type": "png",
+      "lockup": "stacked",
+      "variant": "reverse-white",
+      "size": 192,
+      "sha256": "53ac5159718c2bcadfcb8400f5c4d6a0c60bbe10304f82ef8ea1096b1b33e282"
+    },
+    {
+      "path": "png/grail-stacked-reverse-white-384.png",
+      "type": "png",
+      "lockup": "stacked",
+      "variant": "reverse-white",
+      "size": 384,
+      "sha256": "ef423358827dd1fe2682d34435ceb3bce20f1b0a9ca2bde590e9c8197bc0b3ea"
+    },
+    {
+      "path": "png/grail-stacked-reverse-white-64.png",
+      "type": "png",
+      "lockup": "stacked",
+      "variant": "reverse-white",
+      "size": 64,
+      "sha256": "72f770c145767d23fee455aee81a3bd3b3dbc4c35e8280d9ca10feaf6e1b57b9"
+    },
+    {
+      "path": "png/grail-stacked-reverse-white-768.png",
+      "type": "png",
+      "lockup": "stacked",
+      "variant": "reverse-white",
+      "size": 768,
+      "sha256": "db19dd84ef382ddd29720a117d97f5b05b62567e1753df3caafbc83eaa554c02"
+    },
+    {
+      "path": "png/grail-stacked-reverse-white-96.png",
+      "type": "png",
+      "lockup": "stacked",
+      "variant": "reverse-white",
+      "size": 96,
+      "sha256": "ac4ada08d8cc7a3d3331e7774316acd7b6bb57f85f8a787980dfcf2d641e7955"
+    },
+    {
+      "path": "png/grail-symbol-mono-black-1024.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "mono-black",
+      "size": 1024,
+      "sha256": "8f3cffc4b14b7c3562ff324bb2e06447d6687165d730b742e1967ab84445c5d3"
+    },
+    {
+      "path": "png/grail-symbol-mono-black-128.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "mono-black",
+      "size": 128,
+      "sha256": "5a88f80c2bad769239a2c4087f69d28cc76b3d4e9066584648e8082bdc04693e"
+    },
+    {
+      "path": "png/grail-symbol-mono-black-16.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "mono-black",
+      "size": 16,
+      "sha256": "10abcbd1beb8c6d0e04cb5cb02b292ca1118b3ef77af59eefdf81b3ba32f45cd"
+    },
+    {
+      "path": "png/grail-symbol-mono-black-24.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "mono-black",
+      "size": 24,
+      "sha256": "660f3da185e14de38eb051e7b9c20d07832f69e18da5deb653664fea2f1bfdb3"
+    },
+    {
+      "path": "png/grail-symbol-mono-black-256.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "mono-black",
+      "size": 256,
+      "sha256": "e51d75ad4473cab0a14899566fa639f0d1aab6d11d3819fe52792cbce7342417"
+    },
+    {
+      "path": "png/grail-symbol-mono-black-32.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "mono-black",
+      "size": 32,
+      "sha256": "8423547fdcd0c947bf57a74d48ddc2c370b85a9ec1783affcb10bb47d64f0240"
+    },
+    {
+      "path": "png/grail-symbol-mono-black-48.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "mono-black",
+      "size": 48,
+      "sha256": "b399e23d3322841ab576fd4ddba831d4e19b4fb88ebb078aa7359d730080a607"
+    },
+    {
+      "path": "png/grail-symbol-mono-black-512.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "mono-black",
+      "size": 512,
+      "sha256": "f0a2d946e7f6964cf3795b25bc6512be2398c2f80e7bb47306fb22539443075a"
+    },
+    {
+      "path": "png/grail-symbol-mono-black-64.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "mono-black",
+      "size": 64,
+      "sha256": "5b353839fc67aea306a9857c4be76d8c649dce516b19194bf329af5ab0a7667a"
+    },
+    {
+      "path": "png/grail-symbol-primary-color-1024.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "primary-color",
+      "size": 1024,
+      "sha256": "bfeac250e6624761b28dd0173eebff33b0260b35704b21411535204d48430260"
+    },
+    {
+      "path": "png/grail-symbol-primary-color-128.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "primary-color",
+      "size": 128,
+      "sha256": "c7d0b9c1ea1167ab9c07897582cf462c939383b7b94b2e9ebe8b2459bfd84ff0"
+    },
+    {
+      "path": "png/grail-symbol-primary-color-16.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "primary-color",
+      "size": 16,
+      "sha256": "32c69834e883b2423a0cfb5f4f6ab03980d98fae1ce04ecbde252ebac2dd79a2"
+    },
+    {
+      "path": "png/grail-symbol-primary-color-24.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "primary-color",
+      "size": 24,
+      "sha256": "c5c26385c8bd8cac7c566bb450a4ac97f3675b6893c4e60c7b364c0807c79dbe"
+    },
+    {
+      "path": "png/grail-symbol-primary-color-256.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "primary-color",
+      "size": 256,
+      "sha256": "2da01991ea4a17c907818e3300f4bc645a3e5c9b07fefec51626d95d0f6540ce"
+    },
+    {
+      "path": "png/grail-symbol-primary-color-32.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "primary-color",
+      "size": 32,
+      "sha256": "735648bbc19d1dd58eb78f85eb646182a696c048c08889748990a6526ee70ca2"
+    },
+    {
+      "path": "png/grail-symbol-primary-color-48.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "primary-color",
+      "size": 48,
+      "sha256": "80cba087ff535180a4201b39a5edc02f517bf7327a3a8c35ac85a861abd19e5f"
+    },
+    {
+      "path": "png/grail-symbol-primary-color-512.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "primary-color",
+      "size": 512,
+      "sha256": "e928f84952cc84a83a67e339f240ae7284fa093a77c5926561120b8e37e34e03"
+    },
+    {
+      "path": "png/grail-symbol-primary-color-64.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "primary-color",
+      "size": 64,
+      "sha256": "b9347a1a8d901a09edc8884cff80628d97e2b8b58b287cb0bbc873ddcd1355d6"
+    },
+    {
+      "path": "png/grail-symbol-reverse-white-1024.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "reverse-white",
+      "size": 1024,
+      "sha256": "c5848ed8caf56e173e71a3dcc1ce7788165d1c320bcfe20e5a36e861767e8652"
+    },
+    {
+      "path": "png/grail-symbol-reverse-white-128.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "reverse-white",
+      "size": 128,
+      "sha256": "806d15a7c7e5053598e8d3fb86aca4a5146997632088d9f1123cf53fd247be27"
+    },
+    {
+      "path": "png/grail-symbol-reverse-white-16.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "reverse-white",
+      "size": 16,
+      "sha256": "72d1d58714e06b77710fa1be9b352ee027da54f87f00d1b0b72d17d2a4511228"
+    },
+    {
+      "path": "png/grail-symbol-reverse-white-24.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "reverse-white",
+      "size": 24,
+      "sha256": "5b1f7de6940452bae7720107357fa35fade17b6159570653e34913dc864c9d2c"
+    },
+    {
+      "path": "png/grail-symbol-reverse-white-256.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "reverse-white",
+      "size": 256,
+      "sha256": "248364bdbce22aa3d8ad4c89b0cd892a70d71ebe2b937c89f2c4bbec94e5a91b"
+    },
+    {
+      "path": "png/grail-symbol-reverse-white-32.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "reverse-white",
+      "size": 32,
+      "sha256": "4909ba7c646a6b9f30cdcd0bdd38c85ab93282a8b74a4f6156c8695b710e9239"
+    },
+    {
+      "path": "png/grail-symbol-reverse-white-48.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "reverse-white",
+      "size": 48,
+      "sha256": "3dd0ce3cd1b883fea785f48865d5d4c40f4021a2cae27286d5985a5141f0de0e"
+    },
+    {
+      "path": "png/grail-symbol-reverse-white-512.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "reverse-white",
+      "size": 512,
+      "sha256": "c0da96497c8f334591c0690f10285ee2e9cf5c45cc3b04e97df96f37043f7493"
+    },
+    {
+      "path": "png/grail-symbol-reverse-white-64.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "reverse-white",
+      "size": 64,
+      "sha256": "98dd5710c2a9df0b1f91bdd8c3064850d57765e2202a359826b3b3ecec61b1cc"
+    },
+    {
+      "path": "favicon/favicon.ico",
+      "type": "ico",
+      "lockup": "symbol",
+      "variant": "primary-color",
+      "sizes": [
+        16,
+        32,
+        48
+      ],
+      "role": "favicon",
+      "sha256": "76efe1c04e47194ce483cf30fe0d78847a064320eb646c93dbf717f693901560"
+    },
+    {
+      "path": "favicon/grail-appicon-180.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "primary-color",
+      "size": 180,
+      "role": "appicon",
+      "sha256": "8b326e2a577f2636e1f62b00de28cc1fb4a0c0b407fb47c7c20fdaf6fac399e5"
+    },
+    {
+      "path": "favicon/grail-maskable-192.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "reverse-white",
+      "size": 192,
+      "role": "maskable",
+      "sha256": "4d4f2c3b36ac48766bc4c56e4b2a38569cc071d5a08aaeb0b05a62a8a591be03"
+    },
+    {
+      "path": "favicon/grail-maskable-512.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "reverse-white",
+      "size": 512,
+      "role": "maskable",
+      "sha256": "f3fdb2ff965701a821dbfb6e096e23197714db33bf3dc1d5f874f445a205d0ab"
+    },
+    {
+      "path": "print/grail-horizontal-primary-color.eps",
+      "type": "eps",
+      "lockup": "horizontal",
+      "variant": "primary-color",
+      "sha256": "8ffa7d167a38b8413b5985664d5129e32346412ebb9c3e4503c1a84c15c4caa4"
+    },
+    {
+      "path": "print/grail-horizontal-primary-color.pdf",
+      "type": "pdf",
+      "lockup": "horizontal",
+      "variant": "primary-color",
+      "sha256": "ace127afb6279a2791f9221ba0d4054f28b6f14bd0c1a5a19cee1a14d1611b5e"
+    },
+    {
+      "path": "print/grail-symbol-primary-color.eps",
+      "type": "eps",
+      "lockup": "symbol",
+      "variant": "primary-color",
+      "sha256": "02a116a07175c21e74d8dee711151bb4eda0f19b3a20ddb8234f21791cadcd75"
+    },
+    {
+      "path": "print/grail-symbol-primary-color.pdf",
+      "type": "pdf",
+      "lockup": "symbol",
+      "variant": "primary-color",
+      "sha256": "ba6e90a2e41b1b85c8e4f79d48685c36d036de11b41da2dc623f01ce92875bb5"
+    }
+  ],
+  "deprecated": false,
+  "owners": {
+    "product": "Armorial / Grail",
+    "design": "Trae design session",
+    "brand": "待品牌负责人",
+    "legal": "待法务"
+  },
+  "approvals": [
+    {
+      "date": "2026-12-02",
+      "role": "design",
+      "result": "proposed"
+    },
+    {
+      "date": null,
+      "role": "product",
+      "result": "pending"
+    },
+    {
+      "date": null,
+      "role": "brand",
+      "result": "pending"
+    },
+    {
+      "date": null,
+      "role": "legal",
+      "result": "pending"
+    }
+  ]
+}
