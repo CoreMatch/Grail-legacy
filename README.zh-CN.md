@@ -16,8 +16,10 @@ Grail 为 Armorial 生态提供签名产物分发。它向发布者和服务运�
 
 ## 进一步了解
 
-- [GitHub 上的 Grail](https://github.com/CoreMatch/Grail) — 规范源码仓库
-- [Armorial Grail API 契约](https://github.com/CoreMatch/HA-Contract/blob/main/docs/api/openapi/grail.yaml) — 版本化分发接口
+- [GitHub 上的 Grail-legacy](https://github.com/CoreMatch/Grail-legacy) — 本归档的独立节点快照
+- [Cupbearer](https://github.com/CoreMatch/Cupbearer) — 今天由 `internal/distribution` 提供同一套分发接口
+- [Grail](https://github.com/CoreMatch/Grail) — 当前的发布端 CLI
+- [Armorial Grail API 契约](https://github.com/CoreMatch/MC-Contract/blob/main/docs/api/openapi/grail.yaml) — 版本化分发接口
 - [服务端路由](internal/server/router.go) — 已注册的 HTTP 接口
 - [部署者文档](https://wiki.mcnb.dev/deploy/) — Armorial 运维指引
 

@@ -1,7 +1,7 @@
 // Grail 是 Armorial 生态的产物分发上游：原站 + 分级镜像的混合形态。
 //
 // 设计稿：GRAIL-DESIGN-20261112.md（R2 定稿）。
-// 契约：HA-Contract docs/api/openapi/grail.yaml（METHOD+path 防漂移）。
+// 契约：MC-Contract docs/api/openapi/grail.yaml（METHOD+path 防漂移）。
 //
 // 子命令：
 //   - init       初始化原站：生成根密钥、首个密钥环与状态文档、凭据模板

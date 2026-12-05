@@ -16,8 +16,10 @@ Grail is signed artifact distribution for the Armorial ecosystem. It gives relea
 
 ## Learn more
 
-- [Grail on GitHub](https://github.com/CoreMatch/Grail) — canonical source repository
-- [Armorial Grail API contract](https://github.com/CoreMatch/HA-Contract/blob/main/docs/api/openapi/grail.yaml) — versioned distribution surface
+- [Grail-legacy on GitHub](https://github.com/CoreMatch/Grail-legacy) — this archived standalone-node snapshot
+- [Cupbearer](https://github.com/CoreMatch/Cupbearer) — serves the same distribution surface today from `internal/distribution`
+- [Grail](https://github.com/CoreMatch/Grail) — the current publisher CLI
+- [Armorial Grail API contract](https://github.com/CoreMatch/MC-Contract/blob/main/docs/api/openapi/grail.yaml) — versioned distribution surface
 - [Server routes](internal/server/router.go) — registered HTTP surface
 - [Deployer documentation](https://wiki.mcnb.dev/deploy/) — Armorial operations guidance
 

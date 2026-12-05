@@ -8,7 +8,7 @@ Accepted (records current state, 2026-11-12)
 
 Grail is the HA ecosystem's artifact distribution upstream: an origin
 plus tiered mirrors, publishing signed artifacts across three channels
-(`ci`, `candidate`, `release`). Its external contract is HA-Contract
+(`ci`, `candidate`, `release`). Its external contract is MC-Contract
 `docs/api/openapi/grail.yaml` (METHOD+path drift-checked against
 `internal/server/router.go::NewRouter`); its semantics source is the
 design document

@@ -1,11 +1,11 @@
 # Grail Knowledge Base
 
 ADR-style records for Grail (artifact distribution upstream: origin +
-tiered pull-only mirrors). Anchors follow HA-Contract knowledge/0005
+tiered pull-only mirrors). Anchors follow MC-Contract knowledge/0005
 (symbol first, field second, line last-resort); verify with:
 
 ```bash
-bash /home/lnb/Desktop/HA/HA-Contract/scripts/check-knowledge-anchors.sh
+bash /home/lnb/Desktop/HA/MC-Contract/scripts/check-knowledge-anchors.sh
 ```
 
 (run from this repository root).
